@@ -1,0 +1,1 @@
+I put my code in a superposition: it both compiles and doesn't, and the build only fails the moment my manager observes it.
